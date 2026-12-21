@@ -11,4 +11,4 @@ I'm learning devops☁️💻 things these days. cool right?
 Open to collaborate on interesting projects if I'm not gaming so.. hit me up.
 
 Tech stack I usually make cool stuff with,  
-[![icons](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,typescript,tailwindcss,drizzle,postgresql)](https://crusherlk.vercel.app/)
+[![My Skills](https://skillicons.dev/icons?i=javascript,ts,react,express,tailwind&perline=8)](https://crusherlk.vercel.app/)
